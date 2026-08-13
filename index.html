@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>문학 작품 선정·분석</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">文</div>
+        <div><strong>문학 작품 선정·분석</strong><small>선집 편집 협업 도구</small></div>
+      </div>
+      <nav id="nav"></nav>
+      <div class="sidebar-bottom">
+        <button id="exportBtn" class="ghost full">프로젝트 내보내기</button>
+        <label class="ghost full file-label">프로젝트 가져오기<input id="importInput" type="file" accept="application/json" hidden /></label>
+        <p>데이터: 기존 교과서 문학 작품 DB</p>
+      </div>
+    </aside>
+    <main>
+      <header class="topbar">
+        <div>
+          <h1 id="pageTitle">작품 탐색</h1>
+          <p id="pageDesc">교과서 문학 DB에서 작품을 찾아 선집안에 담습니다.</p>
+        </div>
+        <div class="top-actions">
+          <span id="dataStatus" class="status">데이터 불러오는 중…</span>
+          <select id="activeAnthologySelect" aria-label="현재 선집"></select>
+        </div>
+      </header>
+      <section id="content"></section>
+    </main>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
